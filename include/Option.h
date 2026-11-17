@@ -1,0 +1,14 @@
+#pragma once
+#include <vector>
+
+class Option{
+    private:
+        double _expiry;
+    public:
+        Option(double);
+        double getExpiry() const; //const permet de ne pas modif l'objet
+        virtual double payoff(double) const = 0;
+        virtual ~Option() = default; 
+        virtual double payoffPath(const std::vector<double>&) const;
+        virtual bool isAsianOption() const;
+};
