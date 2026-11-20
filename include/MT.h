@@ -7,10 +7,10 @@ class MT{
         std::mt19937 generator;
         std::uniform_real_distribution<double> uniform_distrib;
         std::normal_distribution<double> normal_distrib;
-        static MT& get_instance(){
+        static MT& get_instance(){ //method to get the unique instance
             static MT instance;
             return instance;
-        } //method to get the unique instance
+        }
         //We delete copy and affectation to be sure to have a unique instance
         MT(const MT&) = delete;
         MT& operator=(const MT&) = delete;
