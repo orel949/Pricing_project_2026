@@ -1,5 +1,4 @@
-#ifndef BINARYTREE_H
-#define BINARYTREE_H
+#pragma once
 
 #include <vector>
 #include <iostream>
@@ -73,4 +72,3 @@ public:
 
 
 
-#endif
