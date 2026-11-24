@@ -3,15 +3,17 @@
 
 class BlackScholesMCPricer{
     private:
-        Option* _option;
-        double _initial_price;
-        double _interest_rate;
-        double _volatility;
-        double _nbPaths;
-        double _payoff_sum;
-        double _squared_payoff_sum;
+        Option* option;
+        double initial_price;
+        double interest_rate;
+        double volatility;
+        double nbPaths;
+        double payoff_sum;
+        double squared_payoff_sum;
     public:
         BlackScholesMCPricer(Option*,double,double,double);
         double getNbPaths()const;
         void generate(int);
+        double operator()() const;
+        std::vector<double> confidenceInterval() const;
 };
