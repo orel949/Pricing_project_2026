@@ -52,3 +52,22 @@ void BlackScholesMCPricer::generate(int nb_paths){
     }
     nbPaths+=nb_paths;
 }
+
+double BlackScholesMCPricer::operator()()const{
+    if (nbPaths==0){
+        throw std::logic_error("no path generated") ;
+    }
+    return payoff_sum/nbPaths;
+}
+
+std::vector<double> BlackScholesMCPricer::confidenceInterval()const{
+    if (nbPaths==0){
+        throw std::logic_error("no path generated");
+    }
+    double mean=payoff_sum/nbPaths;
+    double variance=squared_payoff_sum/nbPaths - mean*mean;
+    std::vector<double>confInterval(2);
+    confInterval[0]=(mean-1.96*std::sqrt(variance/nbPaths)); //we use 1.96 because it's the value corresponding to a 95% confidence interval in a normal distrib
+    confInterval[1]=(mean+1.96*std::sqrt(variance/nbPaths));
+    return confInterval;
+}
