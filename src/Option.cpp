@@ -14,4 +14,7 @@ bool Option::isAsianOption() const{
     return false; //by default, the option is not an asian option
 }
 
+bool Option::isAmericanOption() const{
+    return false; //by default, the option is not an american option
+}
 
