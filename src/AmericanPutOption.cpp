@@ -3,7 +3,7 @@
 #include <algorithm>
 
 AmericanPutOption::AmericanPutOption(double expiry, double strike)
-	: AmericanOption(std::vector<double>{expiry}), _strike(strike)
+	: AmericanOption(expiry), _strike(strike)
 {
 }
 

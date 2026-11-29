@@ -3,7 +3,7 @@
 #include <algorithm>
 
 AmericanCallOption::AmericanCallOption(double expiry, double strike)
-	: AmericanOption(std::vector<double>{expiry}), _strike(strike)
+	: AmericanOption(expiry), _strike(strike)
 {
 }
 
