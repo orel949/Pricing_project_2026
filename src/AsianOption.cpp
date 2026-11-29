@@ -1,6 +1,6 @@
 #include "AsianOption.h"
 
-AsianOption::AsianOption(std::vector<double> time_steps) : Option(time_steps[time_steps.size()-1]){ //on gere le cas time_steps vide ?
+AsianOption::AsianOption(std::vector<double> time_steps) : Option(time_steps[time_steps.size()-1]){
     time_steps_h=time_steps;
 }
 
