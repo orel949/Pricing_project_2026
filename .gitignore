@@ -37,6 +37,8 @@
 *.exe
 *.out
 *.app
+main
+test
 
 # Build directories
 build/
@@ -66,3 +68,6 @@ vcpkg_installed/
 # test output & cache
 Testing/
 .cache/
+
+# Local test files
+src/main.cpp
