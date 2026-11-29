@@ -1,6 +1,5 @@
 #pragma once
 #include "Option.h"
-#include <vector>
 
 class AmericanOption : public Option{
     private:
