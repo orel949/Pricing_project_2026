@@ -6,11 +6,11 @@ double Option::getExpiry() const{
     return _expiry;
 }
 
-double Option::payoffPath(const std::vector<double>& path) const { //evite de modifier Stm le const et & evite la copie
+double Option::payoffPath(const std::vector<double>& path) const {
     if (path.size()==0){
         throw std::invalid_argument("empty path");
     }
-    return payoff(path[path.size()-1]); //last payoff option europeenne
+    return payoff(path[path.size()-1]); //last payoff for european options
 }
 
 bool Option::isAsianOption() const{

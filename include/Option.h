@@ -6,7 +6,7 @@ class Option{
         double _expiry;
     public:
         Option(double);
-        double getExpiry() const; //const permet de ne pas modif l'objet
+        double getExpiry() const; //const ensures that the object is not modified
         virtual double payoff(double) const = 0;
         virtual ~Option() = default; 
         virtual double payoffPath(const std::vector<double>&) const;
