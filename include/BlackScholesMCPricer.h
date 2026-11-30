@@ -1,5 +1,6 @@
 #pragma once
 #include "Option.h"
+#include <vector>
 
 class BlackScholesMCPricer{
     private:
