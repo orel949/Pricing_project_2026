@@ -1,4 +1,5 @@
 #include "AsianOption.h"
+#include <stdexcept>
 
 AsianOption::AsianOption(std::vector<double> time_steps) : Option(time_steps[time_steps.size()-1]){
     time_steps_h=time_steps;
