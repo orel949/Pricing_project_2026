@@ -3,6 +3,7 @@
 #include "AsianOption.h"
 #include <cmath>
 #include <vector>
+#include <stdexcept>
 
 BlackScholesMCPricer::BlackScholesMCPricer(Option* option,double initial_price,double interest_rate,double volatility){
     this->option=option;
