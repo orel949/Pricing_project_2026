@@ -1,4 +1,5 @@
 #include "Option.h"
+#include <stdexcept>
 
 Option::Option(double e):_expiry(e){}
 
