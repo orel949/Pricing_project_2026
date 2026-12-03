@@ -2,7 +2,6 @@
 #include <stdexcept>
 #include <cmath>
 
-
 using namespace std;
 
 CRRPricer::CRRPricer(Option* option, int depth, double asset_price, double up, double down, double interest_rate)
