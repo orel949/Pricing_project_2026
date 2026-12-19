@@ -18,6 +18,13 @@ tests/     fichiers de test
 
 Prérequis : un compilateur C++17 (`g++` ou `clang++`), aucune bibliothèque externe.
 
+Récupérer le projet :
+
+```bash
+git clone https://github.com/orel949/Pricing_project_2026.git
+cd Pricing_project_2026
+```
+
 Le projet ne contient pas de `main()` : on compile toutes les sources avec un fichier de test, depuis la racine du dépôt.
 
 ```bash
@@ -30,6 +37,6 @@ g++ -std=c++17 -Iinclude src/*.cpp tests/test3.cpp -o test3 && ./test3
 - `test2` : Monte Carlo (prend quelques secondes) ;
 - `test3` : CRR comme approximation de Black–Scholes, et options américaines.
 
-## Équipe
+## Équipe 1 (premier groupe passé à l'oral)
 
 PICHARD Aurélien / DEHE-COHEN Tom / MORIN Clémence / BERKOWICZ Anaïs
